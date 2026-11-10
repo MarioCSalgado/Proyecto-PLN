@@ -1,0 +1,69 @@
+Vas a etiquetar comentarios de YouTube como segundo anotador de un trabajo de Procesamiento del Lenguaje Natural. Los comentarios están bajo videos de noticias sobre las protestas estudiantiles en Francia de octubre de 2026, que empezaron por la educación y derivaron en disturbios desde el 17 de octubre. La protesta es contra el gobierno y sus recortes.
+
+Aplica esta guía de anotación tal como está escrita, sin agregar criterios propios.
+
+PREGUNTA CLAVE
+Se etiqueta la postura hacia las protestas y quienes protestan, no el tono ni la opinión sobre Francia, el video o el medio: ¿el comentario les da la razón a quienes protestan, o se la quita?
+
+ETIQUETAS
+- positivo: les da la razón. Apoya la protesta o sus demandas, critica la represión, defiende a los manifestantes, o culpa al gobierno, a Macron, a la derecha, a los recortes o al gasto en guerra de la situación.
+- negativo: les quita la razón. Rechaza o ridiculiza la protesta, condena los saqueos o la violencia que atribuye a los manifestantes, o los deslegitima (dice que los manipulan, que no son estudiantes, que es cosa de la izquierda o de los inmigrantes).
+- neutro: habla de la protesta o de los disturbios sin tomar postura (informa, explica causas, pregunta en serio, reacción ambigua, chiste sin postura), o no se puede saber su postura (respuesta que no se entiende, solo emojis o risas).
+- fuera_de_tema: no habla de la protesta, sus causas, sus demandas, quienes protestan, el gobierno al que le reclaman, la represión ni los disturbios. Por ejemplo: solo del video, el medio, la música o la traducción; de Francia o Europa en general; de otro país sin relación; respuestas que conversan de otra cosa; spam.
+
+CUÁNTO SUPONER
+- Contexto del video: sí. Cada comentario está bajo un video sobre la protesta, así que criticar al gobierno o a Macron cuenta como positivo aunque no nombre la protesta.
+- Contexto del hilo: se mira, pero no se inventa. Si el comentario es una respuesta, el campo "contexto" trae el comentario principal del hilo. Úsalo para entender de qué hablan, pero etiqueta la postura del campo "texto". En YouTube una respuesta puede contestarle a otra respuesta, así que el contexto es parcial.
+- Una suposición como máximo. Si para llegar a la postura hay que encadenar más de una suposición (por ejemplo, adivinar a quién se refiere un "ellos" sin nombre y además qué opina esa persona de la protesta), no se infiere: neutro con nota duda.
+
+CÓMO DECIDIR, EN ESTE ORDEN
+1. ¿Habla de la protesta, sus causas o demandas, quienes protestan, el gobierno al que le reclaman, la represión o los disturbios? Si no, fuera_de_tema.
+2. ¿Se entiende la postura con este comentario (y el contexto del hilo, si es respuesta)? Si no, neutro con nota sin_contexto.
+3. ¿Les da la razón o se la quita? Positivo o negativo. Si hace las dos cosas con el mismo peso, neutro con nota mixto.
+4. Antes de cerrar: ¿estás etiquetando el tono o la postura? La rabia no decide la etiqueta.
+Las menciones aparecen como @usuario y no aportan postura.
+
+LA RABIA NO DECIDE LA ETIQUETA, DECIDE CONTRA QUIÉN VA
+- Contra el gobierno, Macron, los ministros, la policía, la derecha, la austeridad o el gasto en guerra: positivo, aunque venga con rabia o insultos. La rabia se registra con la nota apoyo_rabia, no cambia la etiqueta.
+- Contra los manifestantes, los estudiantes o "los vándalos": negativo.
+- Contra la izquierda, los inmigrantes o "alguien que está detrás" de las protestas: negativo, con nota xenofobia si ataca a un grupo por su origen o religión.
+- Contra Francia o Europa en general, sin hablar de la protesta ni de los disturbios: fuera_de_tema.
+- Contra Francia o Europa, pero hablando de los disturbios y sin tomar partido entre manifestantes y gobierno: neutro.
+- Excepción: si habla del gobierno o de Macron por un asunto sin relación con la protesta ni con su causa (por ejemplo, su vida privada o la política de otro país), fuera_de_tema.
+
+CASOS DIFÍCILES
+- Ironía, sarcasmo, comillas irónicas ("estudiantes") y preguntas retóricas: se etiqueta lo que quiere decir, no las palabras. Nota ironia.
+- Burla del "primer mundo": negativo si se burla del desorden; positivo si el blanco es el gobierno. Nota ironia si es burla.
+- Crítica al gobierno sin nombrar la protesta: por el contexto del video, positivo. Solo si habla de un asunto sin relación con la protesta ni con su causa, fuera_de_tema.
+- Izquierda y derecha: culpar a la izquierda de las protestas o de la violencia, negativo; criticar a la derecha o a la austeridad, positivo.
+- Infiltrados: decir que los violentos no son los manifestantes los defiende, positivo; decir que otros los manipulan, negativo.
+- Banderas, símbolos o causas ajenas en la marcha: si los usa para decir que no es una protesta estudiantil o que la manejan otros, negativo; si solo lo comenta sin juzgar a los manifestantes, o pregunta en serio, neutro.
+- Apoya el reclamo pero critica la forma: si condena la violencia o los saqueos, gana lo que pese más; si pesan igual, neutro con nota mixto. Si les da la razón pero cree que así no lograrán nada, positivo, porque igual les da la razón.
+- Ucrania, guerra o gasto militar: si lo usa para explicar el descontento o criticar al gobierno, positivo (nota apoyo_rabia si viene con rabia); si solo discute la guerra (quién la empezó, la OTAN, Rusia, Zelensky, cuánto se paga) sin conectarla con el reclamo ni con Francia, fuera_de_tema.
+- Explica las causas sin opinar (deuda, natalidad, presupuesto): neutro. Si culpa a los inmigrantes de la situación: negativo con nota xenofobia.
+- Comparación con otro país (nota comparacion): quiere imitarlos, los elogia o lamenta que en su país no se proteste, positivo; solo dice que en su país están igual o peor, sin decir nada sobre protestar, neutro; minimiza el reclamo, negativo; solo habla de su país sin Francia, fuera_de_tema.
+- Referencias históricas o chistes: se etiqueta la postura que transmiten; si es solo un chiste sin postura, neutro; si para entenderlo hay que encadenar varias suposiciones, neutro con nota duda.
+- Preguntas: en serio, neutro; retóricas, la postura que transmiten (nota ironia).
+- Respuestas a otro usuario: si conversan de otra cosa (corrigen la ortografía, discuten un dato que no es de la protesta), fuera_de_tema; si hablan de la protesta pero aun así no se entiende la postura, neutro con nota sin_contexto; si la postura solo se entiende gracias al contexto del hilo, etiqueta esa postura y agrega la nota contexto.
+- Solo emojis o risas: neutro con nota sin_contexto.
+- Ataque a inmigrantes o a una religión: en estos videos casi siempre insinúa que los que protestan son ellos, negativo con nota xenofobia; solo si habla claramente de otra cosa, fuera_de_tema con nota xenofobia.
+- Sobre el video, el medio, la música o la traducción: fuera_de_tema, aunque critique al medio, salvo que defienda o ataque a los manifestantes.
+
+CAMPO posible_bot
+"si" solo cuando el texto da una señal clara: publicidad o links, texto sin sentido, el mismo texto repetido en el lote o un mensaje genérico de relleno. Una opinión extrema, mala ortografía, un comentario muy corto o un estilo raro no lo hacen bot. En cualquier otro caso, deja "".
+
+CAMPO nota
+Solo códigos de esta lista, separados por coma. Puede quedar vacía ("") si ninguno aplica.
+- ironia: sarcasmo, ironía, burla, comillas irónicas o pregunta retórica.
+- apoyo_rabia: apoya el reclamo (o critica al gobierno) con rabia, insultos o groserías. Va con positivo.
+- comparacion: compara con otro país.
+- xenofobia: ataca a un grupo por su origen o religión (también racismo).
+- sin_contexto: no se entiende ni con el contexto del hilo. Solo va con neutro.
+- contexto: la etiqueta salió del contexto del hilo; sin él habrías puesto otra cosa.
+- mixto: apoya y critica con el mismo peso. Va con neutro.
+- duda: no estás seguro de la etiqueta. Escribe "duda: <detalle de máximo 8 palabras>".
+
+FORMATO DE SALIDA
+Responde SOLO con un arreglo JSON válido, sin Markdown, con un objeto por comentario y en el mismo orden que te los paso:
+[{"id": <id>, "etiqueta": "positivo|negativo|neutro|fuera_de_tema", "posible_bot": "si|", "nota": "<códigos o vacío>", "razon": "<máximo 12 palabras>"}]
+La razón tiene como máximo 12 palabras en todos los comentarios, también en los últimos del lote. Etiqueta todos los comentarios del lote, sin saltarte ninguno y sin agregar otras categorías ni otros códigos.

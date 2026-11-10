@@ -1,0 +1,13 @@
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+openpyxl==3.1.5
+nltk==3.10.4
+emosent-py==0.1.7
+rdata==1.1.0
+google-api-python-client==2.201.0
+pysentimiento==0.7.3
+transformers==4.57.6
+torch==2.5.1+cu121

@@ -1,0 +1,16 @@
+# Tarea PLN · notebooks de descarga y análisis (Python 3.11 o superior)
+# Probado con Python 3.11 y 3.13. Al final de cada ejecución, el notebook de análisis
+# guarda las versiones exactas que usaste en versiones_usadas.txt.
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+openpyxl>=3.1
+nltk>=3.9
+emosent-py==0.1.7
+rdata>=1.0
+google-api-python-client>=2.100
+pysentimiento==0.7.3
+transformers>=4.40,<5
+torch>=2.2

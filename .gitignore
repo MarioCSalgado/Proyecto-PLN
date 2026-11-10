@@ -1,0 +1,19 @@
+# El corpus y todo lo que trae el texto de los comentarios no se publica
+datos/*
+!datos/videos.csv
+resultados/*
+!resultados/temas_sentimiento_periodo.csv
+!resultados/versiones_usadas.txt
+anotacion/
+llm/*
+!llm/prompt_*.txt
+secretos/
+
+# Copias y archivos locales
+docs/*.docx
+!docs/guia_anotacion.docx
+_archivo_local/
+
+# Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
