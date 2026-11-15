@@ -1,6 +1,8 @@
 # Opinión en YouTube sobre las protestas en Francia
 
-Tarea 1 del curso **Procesamiento del Lenguaje Natural** (Universidad de Concepción, 2026). Trabajo individual.
+Proyecto del curso **Procesamiento del Lenguaje Natural** (Universidad de Concepción, 2026). Trabajo individual.
+
+> **En desarrollo.** El proyecto tiene dos partes. Este repositorio contiene la primera, ya terminada; la segunda la agregaré cuando esté lista.
 
 En octubre de 2026 hubo protestas estudiantiles en Francia que, desde el fin de semana del 17 de octubre, terminaron en disturbios. Quise ver si eso cambió lo que la gente comentaba en YouTube. Antes de mirar los datos dejé escrita la hipótesis: **después del 17 de octubre sube la proporción de comentarios negativos hacia las protestas**.
 
