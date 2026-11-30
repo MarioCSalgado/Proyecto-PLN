@@ -1,0 +1,21 @@
+# Tarea 2 · versiones exactas de la ejecución entregada
+# Google Colab, GPU Tesla T4, Python 3.13.16, 30-11-2026 (copiadas de resultados/versiones_usadas.txt)
+#
+# IMPORTANTE: scikit-learn fija la partición entrenamiento/validación (StratifiedGroupKFold).
+# Con otra versión (por ejemplo 1.8) la partición cambia (860 en vez de 868 de entrenamiento),
+# el notebook no reconoce las corridas guardadas en resultados/ y vuelve a entrenar todo con otros números.
+#
+# torch se instaló con CUDA 13.0 (2.14.1+cu130). Fuera de Colab:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+transformers==5.22.1
+accelerate==1.15.0
+bitsandbytes==0.50.2
+pysentimiento==0.7.3
+emoji==2.16.0
+scikit-learn==1.6.1
+scipy==1.16.3
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+openpyxl==3.1.5

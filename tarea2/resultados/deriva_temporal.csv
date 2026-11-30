@@ -1,0 +1,13 @@
+entrenamiento,semilla,prueba,f1_macro
+solo_antes,1,antes,0.358212443584784
+solo_antes,1,despues,0.34206053015004734
+control_mismo_n,1,antes,0.3409356725146199
+control_mismo_n,1,despues,0.2934362934362934
+solo_antes,2,antes,0.3713150177496527
+solo_antes,2,despues,0.35785486443381187
+control_mismo_n,2,antes,0.3067251461988304
+control_mismo_n,2,despues,0.311534749034749
+solo_antes,3,antes,0.31115045526810237
+solo_antes,3,despues,0.3544903397734843
+control_mismo_n,3,antes,0.2809134826526131
+control_mismo_n,3,despues,0.3290868176538908

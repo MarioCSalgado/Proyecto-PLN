@@ -1,0 +1,3 @@
+A,B,solo A acierta,solo B acierta,p McNemar,ΔF1 (A−B),IC95 ΔF1,p bootstrap
+RoBERTuito + hilo,RoBERTuito,18,15,0.7283324808813632,0.041639931149289156,"[-0.020, +0.108]",0.1992
+RoBERTuito + hilo,Qwen (maestro),10,39,3.845911694355664e-05,-0.1543994183920222,"[-0.229, -0.081]",0.0

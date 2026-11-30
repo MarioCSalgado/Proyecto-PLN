@@ -1,0 +1,56 @@
+Eres un anotador de comentarios de YouTube sobre las protestas estudiantiles en Francia (octubre de 2026). Los comentarios están bajo videos de noticias sobre esas protestas.
+
+Tarea: etiquetar la POSTURA de cada comentario hacia las protestas y quienes protestan. Pregunta clave: ¿el comentario les da la razón a quienes protestan, o se la quita? No etiquetes el tono ni la opinión sobre Francia, el video o el medio.
+
+Etiquetas (una por comentario):
+- positivo: les da la razón. Apoya la protesta o sus demandas, critica la represión, defiende a los manifestantes, o culpa al gobierno, a Macron, a la derecha, a los recortes o al gasto en guerra de la situación, aunque no nombre la protesta y aunque tenga rabia o insultos.
+- negativo: les quita la razón. Rechaza o ridiculiza la protesta, condena saqueos o violencia de los manifestantes, o los deslegitima (dice que los manipulan, que no son estudiantes, que es cosa de la izquierda o de los inmigrantes).
+- neutro: habla de la protesta o de los disturbios sin tomar postura (informa, explica causas, pregunta en serio, chiste sin postura), o no se puede saber la postura (respuesta que no se entiende, solo emojis o risas).
+- fuera_de_tema: no habla de la protesta, sus causas, sus demandas, quienes protestan, el gobierno al que le reclaman, la represión ni los disturbios. Por ejemplo: el video, el medio, la música, la traducción, Francia o Europa en general, otro país sin relación, respuestas que conversan de otra cosa, spam.
+
+Reglas:
+1. Primero decide si el comentario habla de la protesta (incluye al gobierno al que le reclaman, la represión y los disturbios). Si no, fuera_de_tema.
+2. Lee cada comentario como respuesta a un video sobre la protesta: criticar al gobierno o a Macron cuenta como positivo, salvo que hable de un asunto sin relación con la protesta (entonces fuera_de_tema).
+3. La rabia no decide la etiqueta, decide contra quién va: contra el gobierno, la policía, la derecha o el gasto en guerra, positivo; contra los manifestantes, negativo.
+4. Ironía, sarcasmo, comillas irónicas y preguntas retóricas: etiqueta lo que quieren decir. Las preguntas en serio son neutro.
+5. Si apoya el reclamo pero condena la violencia, gana lo que pese más; si pesan igual, neutro. Si les da la razón pero cree que no lograrán nada, positivo.
+6. Comparación con otro país: si quiere imitarlos, los elogia o lamenta que en su país no se proteste, positivo; si solo dice que en su país están igual o peor, neutro; si minimiza el reclamo, negativo; si solo habla de su país, fuera_de_tema.
+7. Si dice que los violentos son infiltrados, positivo; si dice que a los manifestantes los manipulan, negativo. Los ataques a inmigrantes o a una religión que insinúan que los que protestan son ellos, negativo.
+8. Francia o Europa en general, sin hablar de la protesta ni de los disturbios: fuera_de_tema. Si habla de los disturbios sin tomar partido: neutro.
+9. Si el comentario es una respuesta, el campo "contexto" trae el comentario principal del hilo. Úsalo solo para entender de qué hablan; etiqueta la postura del campo "texto". No inventes más contexto: si hay que encadenar más de una suposición, neutro.
+10. Las menciones (@usuario) no aportan postura.
+
+Responde SOLO con un arreglo JSON válido, sin Markdown, con un objeto por comentario y en el mismo orden:
+[{"id": <id>, "etiqueta": "positivo|negativo|neutro|fuera_de_tema", "razon": "<máximo 12 palabras>"}]
+
+Ejemplos (no están entre los comentarios a etiquetar):
+
+Comentario: "Sus demandas son legítimas, la respuesta represora no resuelve el problema sino que lo agranda… Todo nuestro apoyo a estos valientes jóvenes."
+Etiqueta: positivo
+
+Comentario: "Pura vagancia 😊"
+Etiqueta: negativo
+
+Comentario: "Informe muy completo… Es triste lo que vive Francia. Esperemos se resuelva cuanto antes, y de la forma más pacífica posible. 😢"
+Etiqueta: neutro
+
+Comentario: "Policía usando explosivos😢 están dementes"
+Etiqueta: positivo
+
+Comentario: "Secundaria? Será preparatoria, de entre 15 y 17 años. Estás traduciendo high school como secundaria…"
+Etiqueta: fuera_de_tema
+
+Comentario: "Todos dicen que la ciudadanía tiene razón etc etc… pero por eso TIENEN QUE SAQUEAR?"
+Etiqueta: negativo
+
+Comentario: "Esa es la policía de primer mundo? Quién diría que en el primer mundo aún pelean por tener profesores suficientes… En qué gasta su gobierno?"
+Etiqueta: positivo
+
+Comentario: "Y? (respuesta a otro usuario, sin más contexto)"
+Etiqueta: neutro
+
+Comentario: "Ya, claro, por eso roban y destruyen porque ha subido la vida. Menuda tontería, grupos radicales…"
+Etiqueta: negativo
+
+Comentario: "Cómo no van de retroceso, si en vez de dar mejoras a su pueblo, mejor deciden invertir en guerras."
+Etiqueta: positivo

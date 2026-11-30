@@ -1,0 +1,3 @@
+escenario,tokens entrada,tokens salida (aprox.),USD
+1 comentario por llamada (como en este notebook),1927954,5732,19.56614
+lotes de 50 en JSON (como en la Tarea 1),132238,35825,3.11363

@@ -1,0 +1,37 @@
+{
+ "modo_prueba": false,
+ "gpu": "Tesla T4",
+ "llm_maestro": "Qwen/Qwen2.5-7B-Instruct",
+ "llm_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+ "n_silver_etiquetadas": 1233,
+ "n_eliminados_filtracion": 158,
+ "eliminados_por_motivo": {
+  "usuario también en prueba": 148,
+  "casi duplicado de prueba (coseno > 0.9)": 6,
+  "duplicado exacto de prueba": 4
+ },
+ "n_entrenamiento": 868,
+ "n_validacion": 207,
+ "n_prueba": 200,
+ "umbral_dup": 0.9,
+ "umbral_conf": 0.9,
+ "n_alta_conf": 626,
+ "lr_elegido": 5e-05,
+ "datos_final": "todos",
+ "f1_prueba": {
+  "TF-IDF + RL": 0.3453,
+  "BiLSTM": 0.2664,
+  "RoBERTuito": 0.3274,
+  "Qwen (maestro)": 0.5234,
+  "ChatGPT (Tarea 1)": 0.6459
+ },
+ "robertuito_final_media": 0.3438,
+ "robertuito_final_de": 0.0242,
+ "mcnemar_robertuito_vs_qwen_p": 0.0001,
+ "caida_deriva_media": -0.0401,
+ "robertuito_hilo_media": 0.3525,
+ "robertuito_hilo_de": 0.0125,
+ "mcnemar_hilo_vs_sin_hilo_p": 0.7283,
+ "mcnemar_hilo_vs_qwen_p": 0.0,
+ "n_ejecuciones": 48
+}

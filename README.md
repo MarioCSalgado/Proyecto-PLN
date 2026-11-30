@@ -2,7 +2,7 @@
 
 Proyecto del curso **Procesamiento del Lenguaje Natural** (Universidad de Concepción, 2026). Trabajo individual.
 
-> **En desarrollo.** El proyecto tiene dos partes. Este repositorio contiene la primera, ya terminada; la segunda la agregaré cuando esté lista.
+El proyecto tiene dos partes. Este README describe la primera; la segunda está en [`tarea2/`](tarea2/).
 
 En octubre de 2026 hubo protestas estudiantiles en Francia que, desde el fin de semana del 17 de octubre, terminaron en disturbios. Quise ver si eso cambió lo que la gente comentaba en YouTube. Antes de mirar los datos dejé escrita la hipótesis: **después del 17 de octubre sube la proporción de comentarios negativos hacia las protestas**.
 
@@ -48,8 +48,13 @@ Todas las decisiones, con sus alternativas y la evidencia para elegir, están en
 ├── llm/                          prompts del anotador 2 y de los métodos zero-shot y few-shot
 ├── resultados/                   cruce de temas y sentimiento, y versiones de las librerías
 ├── figuras/                      gráficos del informe
-└── docs/                         documento de decisiones, guía de anotación y presentación
+├── docs/                         documento de decisiones, guía de anotación y presentación
+└── tarea2/                       segunda parte: alumno vs. maestro LLM
 ```
+
+## Segunda parte: deep learning con etiquetas de un LLM
+
+En [`tarea2/`](tarea2/) usé el mismo corpus para preguntar si un modelo pequeño entrenado con etiquetas de un LLM iguala o supera al LLM que lo etiquetó. **No lo hace:** RoBERTuito obtiene un F1-macro de 0,344 ± 0,024 (5 semillas) en los 200 comentarios anotados a mano, frente a 0,523 del maestro (Qwen2.5-7B-Instruct en 4 bits; McNemar p < 0,001). El alumno hereda el sesgo del maestro hacia `neutro`. El detalle está en [`tarea2/README.md`](tarea2/README.md).
 
 ## Sobre los datos
 

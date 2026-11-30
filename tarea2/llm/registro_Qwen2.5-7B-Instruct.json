@@ -1,0 +1,20 @@
+{
+  "modelo": "Qwen/Qwen2.5-7B-Instruct",
+  "revision_hf": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "cuantizacion": "4 bits NF4, doble cuantización, cómputo en fp16",
+  "decodificacion": "sin muestreo: se puntúan las 4 etiquetas completas y se elige la más probable (equivale a temperatura 0 restringida a etiquetas válidas)",
+  "parametros_generacion": {
+    "temperatura": 0,
+    "top_p": null,
+    "max_tokens": "no aplica (no se genera texto)"
+  },
+  "prompt": "llm/prompt_silver_sistema.txt",
+  "prompt_sha256": "3bba3424b99e3dac",
+  "tokens_prompt_sistema": 1279,
+  "n_parametros": 4352972288,
+  "memoria_gpu_max_mb": 6441.3779296875,
+  "gpu": "Tesla T4",
+  "transformers": "5.22.1",
+  "fecha": "2026-11-30T05:35:36",
+  "revision_hf_nota": "transformers 5.x ya no expone config._commit_hash; se tomó el sha de main en la API de Hugging Face el 2026-11-30 (lastModified 2025-01-12, anterior a la descarga)"
+}

@@ -1,0 +1,8 @@
+# textos de comentarios: no publicar (seudonimizados, pero rastreables en YouTube)
+datos/
+cache/
+llm/etiquetas_*.csv
+resultados/etiquetas_silver.csv
+resultados/eliminados_filtraciones.csv
+resultados/predicciones_corpus.csv
+resultados/errores_alumno_vs_maestro.xlsx

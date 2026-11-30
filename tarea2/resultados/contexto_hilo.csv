@@ -1,0 +1,10 @@
+modelo,subconjunto,f1_media,f1_de,semillas
+RoBERTuito (sin hilo),todos (200),0.34383435961911485,0.024223196910010084,5
+RoBERTuito (sin hilo),respuestas (61),0.2897623753058536,0.030387276754126603,5
+RoBERTuito (sin hilo),no respuestas (139),0.3669416580920874,0.02511993961954432,5
+RoBERTuito + hilo,todos (200),0.35247566771785765,0.012467459899175054,5
+RoBERTuito + hilo,respuestas (61),0.27543167755548065,0.034842460970217856,5
+RoBERTuito + hilo,no respuestas (139),0.37459712260226796,0.012489718906559625,5
+Qwen (maestro),todos (200),0.5234450763446286,,1
+Qwen (maestro),respuestas (61),0.3944583298031575,,1
+Qwen (maestro),no respuestas (139),0.5937603299519325,,1
