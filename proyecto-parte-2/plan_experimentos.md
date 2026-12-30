@@ -1,4 +1,4 @@
-# Plan de experimentos · Tarea 2
+# Plan de experimentos · Proyecto parte 2
 
 *Escrito antes de entrenar. Las cifras de tiempo son estimaciones.*
 
@@ -12,7 +12,7 @@
 - Filtrar por confianza no debería mejorar mucho, porque reduce datos y puede desbalancear las clases.
 
 **Particiones.**
-- **Prueba:** los 200 comentarios anotados a mano en la Tarea 1. No se usan para entrenar ni para elegir nada; se evalúan al final.
+- **Prueba:** los 200 comentarios anotados a mano en la parte 1. No se usan para entrenar ni para elegir nada; se evalúan al final.
 - **Silver:** los 1.233 comentarios restantes, etiquetados por el LLM. Antes de dividirlos se eliminan:
   1. los comentarios de usuarios que también aparecen en la prueba (148);
   2. los duplicados exactos de algún texto de prueba;

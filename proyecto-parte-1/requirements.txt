@@ -1,4 +1,4 @@
-# Tarea PLN · notebooks de descarga y análisis (Python 3.11 o superior)
+# Proyecto parte 1 · notebooks de descarga y análisis (Python 3.11 o superior)
 # Probado con Python 3.11 y 3.13. Al final de cada ejecución, el notebook de análisis
 # guarda las versiones exactas que usaste en versiones_usadas.txt.
 pandas>=2.2

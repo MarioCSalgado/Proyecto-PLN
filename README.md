@@ -2,7 +2,7 @@
 
 Proyecto del curso **Procesamiento del Lenguaje Natural** (Universidad de Concepción, 2026). Trabajo individual.
 
-El proyecto tiene dos partes. Este README describe la primera; la segunda está en [`tarea2/`](tarea2/).
+El proyecto tiene dos partes. Este README describe la primera; la segunda está en [`proyecto-parte-2/`](proyecto-parte-2/).
 
 En octubre de 2026 hubo protestas estudiantiles en Francia que, desde el fin de semana del 17 de octubre, terminaron en disturbios. Quise ver si eso cambió lo que la gente comentaba en YouTube. Antes de mirar los datos dejé escrita la hipótesis: **después del 17 de octubre sube la proporción de comentarios negativos hacia las protestas**.
 
@@ -23,9 +23,9 @@ Para probarla descargué **1.433 comentarios** de cuatro videos de BBC News Mund
 | Léxico NRC en español | 0,38 (0,31 a 0,45) |
 | pysentimiento general | 0,38 (0,31 a 0,45) |
 
-![Robustez del cambio en % negativo](figuras/robustez.png)
+![Robustez del cambio en % negativo](proyecto-parte-1/figuras/robustez.png)
 
-![Emociones antes y después del 17 de octubre](figuras/emociones_periodo.png)
+![Emociones antes y después del 17 de octubre](proyecto-parte-1/figuras/emociones_periodo.png)
 
 ## Cómo lo hice
 
@@ -41,20 +41,21 @@ Todas las decisiones, con sus alternativas y la evidencia para elegir, están en
 ## Estructura
 
 ```
-├── analisis_tarea_pln.ipynb      análisis completo (2.1 a 2.6), ya ejecutado
-├── descarga_comentarios.ipynb    descarga desde la API de YouTube
-├── requirements.txt
-├── datos/videos.csv              título, vistas y likes de cada video
-├── llm/                          prompts del anotador 2 y de los métodos zero-shot y few-shot
-├── resultados/                   cruce de temas y sentimiento, y versiones de las librerías
-├── figuras/                      gráficos del informe
-├── docs/                         documento de decisiones, guía de anotación y presentación
-└── tarea2/                       segunda parte: alumno vs. maestro LLM
+├── proyecto-parte-1/                 primera parte: opinión antes y después del 17 de octubre
+│   ├── proyecto_parte_1.ipynb        análisis completo (2.1 a 2.6), ya ejecutado
+│   ├── descarga_comentarios.ipynb    descarga desde la API de YouTube
+│   ├── requirements.txt
+│   ├── datos/videos.csv              título, vistas y likes de cada video
+│   ├── llm/                          prompts del anotador 2 y de los métodos zero-shot y few-shot
+│   ├── resultados/                   cruce de temas y sentimiento, y versiones de las librerías
+│   ├── figuras/                      gráficos del informe
+│   └── docs/                         documento de decisiones, guía de anotación y presentación
+└── proyecto-parte-2/                 segunda parte: alumno vs. maestro LLM
 ```
 
 ## Segunda parte: deep learning con etiquetas de un LLM
 
-En [`tarea2/`](tarea2/) usé el mismo corpus para preguntar si un modelo pequeño entrenado con etiquetas de un LLM iguala o supera al LLM que lo etiquetó. **No lo hace:** RoBERTuito obtiene un F1-macro de 0,344 ± 0,024 (5 semillas) en los 200 comentarios anotados a mano, frente a 0,523 del maestro (Qwen2.5-7B-Instruct en 4 bits; McNemar p < 0,001). El alumno hereda el sesgo del maestro hacia `neutro`. El detalle está en [`tarea2/README.md`](tarea2/README.md).
+En [`proyecto-parte-2/`](proyecto-parte-2/) usé el mismo corpus para preguntar si un modelo pequeño entrenado con etiquetas de un LLM iguala o supera al LLM que lo etiquetó. **No lo hace:** RoBERTuito obtiene un F1-macro de 0,344 ± 0,024 (5 semillas) en los 200 comentarios anotados a mano, frente a 0,523 del maestro (Qwen2.5-7B-Instruct en 4 bits; McNemar p < 0,001). El alumno hereda el sesgo del maestro hacia `neutro`. El detalle está en [`proyecto-parte-2/README.md`](proyecto-parte-2/README.md).
 
 ## Sobre los datos
 
@@ -62,9 +63,9 @@ En [`tarea2/`](tarea2/) usé el mismo corpus para preguntar si un modelo pequeñ
 
 ## Documentos
 
-- [`docs/documento_decisiones.pdf`](docs/documento_decisiones.pdf): informe con las decisiones, la ficha de datos, la declaración de uso de IA y los prompts.
-- [`docs/presentacion.pdf`](docs/presentacion.pdf): presentación de los resultados.
-- [`docs/guia_anotacion.docx`](docs/guia_anotacion.docx): guía de anotación de una página.
+- [`proyecto-parte-1/docs/documento_decisiones.pdf`](proyecto-parte-1/docs/documento_decisiones.pdf): informe con las decisiones, la ficha de datos, la declaración de uso de IA y los prompts.
+- [`proyecto-parte-1/docs/presentacion.pdf`](proyecto-parte-1/docs/presentacion.pdf): presentación de los resultados.
+- [`proyecto-parte-1/docs/guia_anotacion.docx`](proyecto-parte-1/docs/guia_anotacion.docx): guía de anotación de una página.
 
 ## Referencias
 
